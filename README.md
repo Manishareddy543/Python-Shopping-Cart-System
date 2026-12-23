@@ -36,6 +36,28 @@ A console-based Shopping Cart System developed using Python.
 ```bash
 python shopping_cart.py
 ```
+## Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main-menusc.png)
+
+### 2. Owner Menu
+![Owner Menu](screenshots/owner-menusc.png)
+
+### 3. User Menu
+![User Menu](screenshots/user-menusc.png)
+
+### 4. View Products
+![View Products](screenshots/view-productssc.png)
+
+### 5. View Cart
+![View Cart](screenshots/view-cartsc.png)
+
+### 6. Checkout
+![Checkout](screenshots/checkoutsc.png)
+
+### 7. Order History
+![Order History](screenshots/order-historysc.png)
 
 ## Data Storage
 The application uses text files to store product details, user information, cart details, and order history.
