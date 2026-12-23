@@ -1,6 +1,10 @@
 # Python Shopping Cart System
 
-A console-based Shopping Cart System developed using Python.
+A console-based Shopping Cart System developed using Python. This project provides separate Admin and User functionalities to manage products, shopping carts, customer information, and orders through file handling.
+
+##Project Overview
+
+The system allows administrators to manage product details and monitor customer orders, while users can browse products, manage their shopping carts, and complete purchases.
 
 ## Features
 
@@ -33,9 +37,8 @@ A console-based Shopping Cart System developed using Python.
 3. Open the project folder.
 4. Run the following command:
 
-```bash
 python shopping_cart.py
-```
+
 ## Screenshots
 
 ### 1. Main Menu
@@ -60,4 +63,17 @@ python shopping_cart.py
 ![Order History](screenshots/order-historysc.png)
 
 ## Data Storage
-The application uses text files to store product details, user information, cart details, and order history.
+The application uses text files to maintain:
+- Product details
+- User information
+- Shopping cart details
+- Order history
+Personal user and order data files are excluded from version control using .gitignore
+
+##Project Type
+Individual
+
+##Author
+Manisha Reddy
+
+##Developed using Python
