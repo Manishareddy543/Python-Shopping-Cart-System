@@ -70,10 +70,10 @@ The application uses text files to maintain:
 - Order history
 Personal user and order data files are excluded from version control using .gitignore
 
-##Project Type
+## Project Type
 Individual
 
-##Author
+## Author
 Manisha Reddy
 
-##Developed using Python
+## Developed using Python
