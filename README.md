@@ -63,12 +63,14 @@ python shopping_cart.py
 ![Order History](screenshots/order-historysc.png)
 
 ## Data Storage
+
 The application uses text files to maintain:
 - Product details
 - User information
 - Shopping cart details
 - Order history
-Personal user and order data files are excluded from version control using .gitignore
+
+Personal user and order data files are excluded from version control using `.gitignore`.
 
 ## Project Type
 Individual
@@ -76,4 +78,5 @@ Individual
 ## Author
 Manisha Reddy
 
-## Developed using Python
+## Developed using 
+Python
