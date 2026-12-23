@@ -2,7 +2,7 @@
 
 A console-based Shopping Cart System developed using Python. This project provides separate Admin and User functionalities to manage products, shopping carts, customer information, and orders through file handling.
 
-##Project Overview
+## Project Overview
 
 The system allows administrators to manage product details and monitor customer orders, while users can browse products, manage their shopping carts, and complete purchases.
 
