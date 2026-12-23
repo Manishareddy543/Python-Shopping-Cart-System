@@ -1,0 +1,5 @@
+users.txt
+carts.txt
+orders.txt
+__pycache__/
+*.pyc
